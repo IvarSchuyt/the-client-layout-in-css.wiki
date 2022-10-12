@@ -6,8 +6,11 @@
 ### Basic code
 ![code basic 1](https://user-images.githubusercontent.com/112855849/195307891-757802c2-09d0-46be-b7df-c85fd750bb6e.png)
 <br>
-Tijdens het coderen begon ik met het bepalen van de grid template colums en rows. Dit deed ik aan de hand van de schetsen die ik van te voren had gemaakt.
+Tijdens het coderen begon ik met het bepalen van de grid template columns en rows. Dit deed ik aan de hand van de schetsen die ik van te voren had gemaakt.
 Daarna vulde ik de template areas in. De opdracht ging me goed af en ik had alle basic grids zonder vast te lopen afgemaakt.
 
 ## Advanced schetsen
 ![image3 (1)](https://user-images.githubusercontent.com/112855849/194258411-3613e836-b022-4b6c-aca5-01c390e17283.jpeg)
+
+### Advanced code
+De advanced opdrachten liep ik al snel vast. De eerste twee lukte me met hulp, maar bij de derde kwam ik er niet meer uit. IK was al aardig trots dat de basic levels goed gelukt waren, dus ik koos ervoor om het hier bij te laten en verder te gaan aan mijn user story.
