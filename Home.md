@@ -13,4 +13,4 @@ Daarna vulde ik de template areas in. De opdracht ging me goed af en ik had alle
 ![image3 (1)](https://user-images.githubusercontent.com/112855849/194258411-3613e836-b022-4b6c-aca5-01c390e17283.jpeg)
 
 ### Advanced code
-De advanced opdrachten liep ik al snel vast. De eerste twee lukte me met hulp, maar bij de derde kwam ik er niet meer uit. IK was al aardig trots dat de basic levels goed gelukt waren, dus ik koos ervoor om het hier bij te laten en verder te gaan aan mijn user story.
+Bij de advanced opdrachten liep ik al snel vast. De eerste twee lukte me met hulp, maar bij de derde kwam ik er niet meer uit. IK was al aardig trots dat de basic levels goed gelukt waren, dus ik koos ervoor om het hier bij te laten en verder te gaan aan mijn user story.
