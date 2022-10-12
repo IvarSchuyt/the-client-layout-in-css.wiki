@@ -14,3 +14,5 @@ Daarna vulde ik de template areas in. De opdracht ging me goed af en ik had alle
 
 ### Advanced code
 Bij de advanced opdrachten liep ik al snel vast. De eerste twee lukte me met hulp, maar bij de derde kwam ik er niet meer uit. IK was al aardig trots dat de basic levels goed gelukt waren, dus ik koos ervoor om het hier bij te laten en verder te gaan aan mijn user story.
+<br>
+![code advanced 2](https://user-images.githubusercontent.com/112855849/195324832-50625b8f-5a18-4963-8052-81612fbafd05.png)
